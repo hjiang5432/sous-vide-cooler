@@ -8,10 +8,14 @@ Units in the study are millimeters. Four setups sit side by side:
 corner, short end, front long side, and center.
 """
 
+import inspect
 import os
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+SCRIPT_FILE = globals().get("__file__") or inspect.getfile(inspect.currentframe())
+SRC_DIR = os.path.dirname(os.path.abspath(SCRIPT_FILE))
+if SRC_DIR not in sys.path:
+    sys.path.insert(0, SRC_DIR)
 
 import salome
 
@@ -35,7 +39,7 @@ from bath import (
 )
 
 MM = 1000.0
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(SRC_DIR)
 GEOM_DIR = os.path.join(ROOT, "geometry")
 os.makedirs(GEOM_DIR, exist_ok=True)
 
