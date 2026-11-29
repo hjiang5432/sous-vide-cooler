@@ -1,0 +1,77 @@
+{
+  "cooker": "Anova Precision Cooker 3.0 AN525-US00",
+  "flow_lpm": 8.0,
+  "cooler": "Coleman 48-quart chest, interior 19.75 x 9.50 x 11.375 in",
+  "water_depth_in": 8.0,
+  "skirt_diameter_mm": 78,
+  "lid_hole_diameter_mm": 82,
+  "jet_slot_mm": [
+    20,
+    15
+  ],
+  "model": "2D lattice Boltzmann, horizontal slice through the side jet",
+  "eddy_viscosity_m2_s": 0.0012386419753086424,
+  "dead_threshold_cm_s": 2.0,
+  "cases": [
+    {
+      "position": "corner",
+      "flow_lpm": 8.0,
+      "hole_x_in": 1.97,
+      "hole_y_in": 1.97,
+      "target_jet_cm_s": 44.4,
+      "achieved_jet_cm_s": 44.4,
+      "mean_cm_s": 3.85,
+      "p10_cm_s": 0.0,
+      "dead_fraction_under_2cm_s": 0.5882,
+      "unmixed_fraction_after_10s": 0.657,
+      "eddy_viscosity_m2_s": 0.0012386419753086424,
+      "aim_x": 0.943,
+      "aim_y": 0.332
+    },
+    {
+      "position": "short_end",
+      "flow_lpm": 8.0,
+      "hole_x_in": 1.97,
+      "hole_y_in": 4.75,
+      "target_jet_cm_s": 44.4,
+      "achieved_jet_cm_s": 44.4,
+      "mean_cm_s": 4.11,
+      "p10_cm_s": 0.0,
+      "dead_fraction_under_2cm_s": 0.6064,
+      "unmixed_fraction_after_10s": 0.5897,
+      "eddy_viscosity_m2_s": 0.0012386419753086424,
+      "aim_x": 1.0,
+      "aim_y": 0.0
+    },
+    {
+      "position": "long_side",
+      "flow_lpm": 8.0,
+      "hole_x_in": 9.87,
+      "hole_y_in": 1.97,
+      "target_jet_cm_s": 44.4,
+      "achieved_jet_cm_s": 44.4,
+      "mean_cm_s": 6.21,
+      "p10_cm_s": 0.2,
+      "dead_fraction_under_2cm_s": 0.3301,
+      "unmixed_fraction_after_10s": 0.1755,
+      "eddy_viscosity_m2_s": 0.0012386419753086424,
+      "aim_x": 0.0,
+      "aim_y": 1.0
+    },
+    {
+      "position": "center",
+      "flow_lpm": 8.0,
+      "hole_x_in": 9.87,
+      "hole_y_in": 4.75,
+      "target_jet_cm_s": 44.4,
+      "achieved_jet_cm_s": 44.4,
+      "mean_cm_s": 4.01,
+      "p10_cm_s": 0.0,
+      "dead_fraction_under_2cm_s": 0.6153,
+      "unmixed_fraction_after_10s": 0.6083,
+      "eddy_viscosity_m2_s": 0.0012386419753086424,
+      "aim_x": 1.0,
+      "aim_y": 0.0
+    }
+  ]
+}
